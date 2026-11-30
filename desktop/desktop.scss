@@ -1,3 +1,16 @@
+html.desktop-view #main-outlet .featured-cards-container {
+  margin-left: -1.25rem;
+  padding-left: 1.25rem;
+
+  .featured-card {
+    $featured-card-width: 376px * 0.74;
+    flex: 0 0 auto;
+    width: #{"min(#{$featured-card-width}, calc((100% - 4.5rem - 2px) / 4))"};
+    min-width: #{"min(#{$featured-card-width}, calc((100% - 4.5rem - 2px) / 4))"};
+    max-width: #{"min(#{$featured-card-width}, calc((100% - 4.5rem - 2px) / 4))"};
+  }
+}
+
 .featured-cards-container {
   display: flex;
   height: #{$cards-height}px;

@@ -1,4 +1,4 @@
-#main-outlet .featured-cards-container {
+html.mobile-view #main-outlet .featured-cards-container {
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -20,9 +20,10 @@
   }
 
   .featured-card {
-    width: 72vw;
+    width: 187px;
     min-width: 187px;
-    max-width: 72vw;
+    max-width: 187px;
+    flex: 0 0 187px;
     height: 216px;
     min-height: 216px;
     max-height: 216px;
@@ -138,4 +139,9 @@
 #main-outlet .featured-cards-dot{
   height: 6px;
   width: 6px;
+}
+html.mobile-view #main-outlet .featured-cards-prev,
+html.mobile-view #main-outlet .featured-cards-next {
+  width: 2.2rem;
+  height: 2.2rem;
 }

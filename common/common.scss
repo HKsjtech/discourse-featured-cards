@@ -81,10 +81,12 @@
 #main-outlet .featured-cards-container .featured-card{
   min-width: calc(376px * 0.74);
   max-width: calc(376px * 0.74);
-}
-#main-outlet .featured-cards-container .featured-card{
   box-shadow: 0px 11px 29px 0px rgba(0,0,0,0.05);
   border-radius: 21px 21px 21px 21px;
+
+  &:first-child {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.045);
+  }
 }
 
 #main-outlet .featured-cards-dot.is-active {
